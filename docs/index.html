@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Game matchmaking, session lifecycle, and patch release workflows in one API.">
+  <title>ECO Gaming Workflow Engine</title>
+  <style>
+    :root{color-scheme:dark;--bg:#10131b;--panel:#1b2030;--text:#f4f3fc;--muted:#b3b0c9;--accent:#c2a3ff}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,#392c5b 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+    main{max-width:900px;margin:auto;padding:72px 24px}h1{font-size:clamp(2.4rem,8vw,4.7rem);line-height:1.04;letter-spacing:-.05em}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+    p{color:var(--muted)}a{color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:28px 0}.card{padding:22px;border:1px solid #39334d;border-radius:16px;background:var(--panel)}code{color:#d7c6ff}
+  </style>
+</head>
+<body><main>
+  <p class="eyebrow">Game operations · JavaScript</p>
+  <h1>From queue to live service.</h1>
+  <p>Coordinate fair matchmaking, safe session progression, and reviewed game patches through explicit, testable workflows.</p>
+  <section class="grid" aria-label="Workflow capabilities">
+    <article class="card"><h2>Matchmaking</h2><p>Pair by region and mode, with a bounded rating gap. Keep unmatched players queued.</p></article>
+    <article class="card"><h2>Sessions</h2><p>Enforce the lifecycle <code>scheduled → active → completed</code>.</p></article>
+    <article class="card"><h2>Patch releases</h2><p>Require passing tests and named approval before deployment.</p></article>
+  </section>
+  <section class="card"><h2>Explore the service</h2><p><code>npm ci &amp;&amp; npm start</code> · health endpoint: <code>GET /health</code></p><p><a href="architecture.md">Architecture and API routes</a> · <a href="https://github.com/simoouahbiGHALINOA/eco-gaming-workflow-engine">Source repository</a></p></section>
+</main></body>
+</html>
