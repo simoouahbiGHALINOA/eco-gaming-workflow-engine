@@ -26,13 +26,13 @@
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^8.18.0",
     "lucide-react": "^0.460.0",
-    "react": "18.3.1",
+    "react": "19.3.1",
     "react-dom": "18.3.1",
     "three": "0.187.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "@types/react": "18.3.1",
+    "@types/react": "19.3.4",
     "@types/react-dom": "18.3.1",
     "@types/three": "0.187.0",
     "@vitejs/plugin-react": "^4.3.4",
