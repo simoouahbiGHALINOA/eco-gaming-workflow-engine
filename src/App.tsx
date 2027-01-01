@@ -34,8 +34,8 @@ const SOURCE_URL = 'https://github.com/simoouahbiGHALINOA/eco-gaming-workflow-en
 function ThemeModeIcon({ className = '' }: { className?: string }) {
   return (
     <>
-      <img className={`brand-mode-icon brand-logo-dark ${className}`} src="/icons/LOGOO-outline-avatar-white.png" alt="" aria-hidden="true" />
-      <img className={`brand-mode-icon brand-logo-light ${className}`} src="/icons/LOGOO-outline-avatar-black.png" alt="" aria-hidden="true" />
+      <img className={`brand-mode-icon brand-logo-dark ${className}`} src={import.meta.env.BASE_URL + 'icons/LOGOO-outline-avatar-lime.png'} alt="" aria-hidden="true" />
+      <img className={`brand-mode-icon brand-logo-light ${className}`} src={import.meta.env.BASE_URL + 'icons/LOGOO-outline-avatar-lime.png'} alt="" aria-hidden="true" />
     </>
   );
 }
